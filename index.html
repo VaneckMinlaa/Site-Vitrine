@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residence Universitaire Saint Jean</title>
+    <meta name="description" content="Site de presentation de la Residence Universitaire Saint Jean">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header id="main-header">
+    <div class="logo">
+        <a href="#acceuil">Saint<span class="logo-accent">Jean</span></a>
+    </div>
+    <nav class="nav-links" id="nav-links">
+        <a href="#acceuil">Accueil</a>
+        <a href="#securite">Sécurité</a>
+        <a href="#avantage">Avantages</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">
+            <i class="fas fa-sun sun-icon"></i>
+            <i class="fas fa-moon moon-icon"></i>
+        </button>
+        <button class="acceuil-button-2 hide-mobile">Contacter</button>
+        <button class="burger-menu" id="burger-menu" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+    </header>
+
+    <section id="acceuil">
+        <div class="container animate-up delay-1">
+            <h1 class="acceuil-title">Bienvenue à la Résidence Universitaire <span class="text-accent">Saint Jean</span></h1>
+            <p class="acceuil-subtitle">Un environnement moderne et sécurisé, conçu pour favoriser votre réussite académique et votre bien-être au quotidien.</p>
+            <div class="hero-btns animate-up delay-2">
+                <button class="acceuil-button-1">Découvrir</button>
+                <button class="acceuil-button-2">Contacter</button>
+            </div>
+        </div>
+    </section>
+
+    <main id="content">
+        <!--<section id="vivre">
+            <div class="animate-up delay-1">
+                <h1 class="acceuil-title">Votre nouvelle maison à la résidence Saint Jean</h1>
+                <p class="acceuil-subtitle">La résidence universitaire offre bien plus qu'un simple logement. C'est un espace où l'étude rencontre la vie communautaire, où chaque étudiant construit ses souvenirs les plus importants. Nous croyons que le cadre de vie influence la réussite académique et l'épanouissement personnel.</p>
+                <div class="hero-btns animate-up delay-2">
+                    <button class="acceuil-button-1">Visiter</button>
+                    <button class="acceuil-button-2">Nous rejoindre</button>
+                </div>
+            </div>
+        </section>-->
+
+        <section id="espace">
+            <div class="section-header">
+                <h2 class="section-title">Les espaces</h2>
+                <p class="section-subtitle">Découvrez les chambres, les salons et les jardins de la résidence</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item item-1"><img src="assets/images/2.jpg" alt="Espace 1"></div>
+                <div class="bento-item item-2"><img src="assets/images/3.jpg" alt="Espace 2"></div>
+                <div class="bento-item item-3"><img src="assets/images/4.jpg" alt="Espace 3"></div>
+                <div class="bento-item item-4"><img src="assets/images/5.jpg" alt="Espace 4"></div>
+                <div class="bento-item item-5"><img src="assets/images/6.jpg" alt="Espace 5"></div>
+                <div class="bento-item item-6"><img src="assets/images/7.jpg" alt="Espace 6"></div>
+            </div>
+        </section>
+
+        <section id="pourquoi">
+            <div class="section-header">
+                <h2 class="section-title">Pourquoi choisir <span class="text-accent">Saint Jean</span> ?</h2>
+                <p class="section-subtitle">Nous offrons bien plus qu'un simple toit. Voici nos piliers pour votre réussite.</p>
+            </div>
+            <div class="arguments-grid">
+                <div class="argument-item">
+                    <div class="arg-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Réussite Académique</h3>
+                    <p>Un environnement calme et des espaces d'étude partagés pour favoriser la concentration et l'entraide entre étudiants.</p>
+                </div>
+                <div class="argument-item">
+                    <div class="arg-icon"><i class="fas fa-house-chimney"></i></div>
+                    <h3>Confort Moderne</h3>
+                    <p>Des chambres entièrement équipées et une connectivité fibre optique pour allier confort de vie et efficacité dans vos travaux.</p>
+                </div>
+                <div class="argument-item">
+                    <div class="arg-icon"><i class="fas fa-user-group"></i></div>
+                    <h3>Esprit de Communauté</h3>
+                    <p>Une ambiance bienveillante et des espaces de vie commune pour créer des amitiés durables et ne jamais se sentir seul.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="securite">
+            <div class="split-section">
+                <div class="split-text">
+                    <span class="category-tag">Sécurité</span>
+                    <h2 class="acceuil-title">Protégée jour et nuit</h2>
+                    <p class="acceuil-subtitle">La résidence bénéficie d'une surveillance constante et d'un personnel dédié. Vos études se font dans un environnement sûr et serein.</p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-bed feature-icon"></i>
+                            <h3>Confort quotidien</h3>
+                            <p>Chambres spacieuses équipées du mobilier essentiel pour étudier sereinement.</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-users-viewfinder feature-icon"></i>
+                            <h3>Vie sociale</h3>
+                            <p>Espaces communs conçus pour créer des liens durables entre résidents.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="split-image">
+                    <img src="assets/images/securite.jpg" alt="Sécurité" class="acceuil-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="avantage">
+            <div class="section-header">
+                <span class="category-tag">Avantages</span>
+                <h2 class="section-title">Ce qui vous attend</h2>
+                <p class="section-subtitle">Découvrez les services et commodités qui font de cette résidence un choix idéal.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="advantage-card" style="background-image: url('assets/images/campus.jpg');">
+                    <div class="card-content">
+                        <span class="tag">Localisation</span>
+                        <h3>Près des campus</h3>
+                        <p>À moins de 5 minutes à pied des facultés, économisez du temps de transport quotidien.</p>
+                        <a href="#" class="link-more">Voir <i class="arrow"></i></a>
+                    </div>
+                </div>
+                <div class="advantage-card" style="background-image: url('assets/images/wifi.jpg');">
+                    <div class="card-content">
+                        <span class="tag">Connectivité</span>
+                        <h3>Internet haute vitesse</h3>
+                        <p>Une connexion fibre dédiée dans chaque chambre pour vos études et vos loisirs sans latence.</p>
+                        <a href="#" class="link-more">Voir <i class="arrow"></i></a>
+                    </div>
+                </div>
+                <div class="advantage-card" style="background-image: url('assets/images/securite.jpg');">
+                    <div class="card-content">
+                        <span class="tag">Tranquillité</span>
+                        <h3>Sécurité 24h/24</h3>
+                        <p>Contrôle d'accès par badge et présence humaine permanente pour votre sécurité.</p>
+                        <a href="#" class="link-more">Voir <i class="arrow"></i></a>
+                    </div>
+                </div>
+                <div class="advantage-card" style="background-image: url('assets/images/study.jpg');">
+                    <div class="card-content">
+                        <span class="tag">Réussite</span>
+                        <h3>Espaces d'étude</h3>
+                        <p>Salles de coworking silencieuses et équipées pour favoriser votre concentration.</p>
+                        <a href="#" class="link-more">Voir <i class="arrow"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogue">
+            <div class="section-header">
+                <span class="category-tag">Disponibilités</span>
+                <h2 class="section-title">Trouvez votre chambre idéale</h2>
+                <p class="section-subtitle">Une sélection de chambres modernes et équipées pour votre confort.</p>
+            </div>
+            <div class="catalogue-grid">
+                <!-- Room Card 1 -->
+                <a href="chambre.html" class="room-card">
+                    <div class="room-image">
+                        <img src="assets/images/6.jpg" alt="Chambre Solo">
+                        <span class="room-tag">Premium</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Studio Solo Confort</h3>
+                            <div class="rating"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <p class="location">Bâtiment A, 2ème étage</p>
+                        <div class="room-stats">
+                            <span><i class="fas fa-bed"></i> 1 Lit</span>
+                            <span><i class="fas fa-shower"></i> Privatif</span>
+                            <span><i class="fas fa-expand"></i> 18m²</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="price">80000 FCFA<span>/mois</span></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Room Card 2 -->
+                <a href="chambre.html" class="room-card">
+                    <div class="room-image">
+                        <img src="assets/images/5.jpg" alt="Chambre Duo">
+                        <span class="room-tag">Duo</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Chambre Partagée</h3>
+                            <div class="rating"><i class="fas fa-star"></i> 4.7</div>
+                        </div>
+                        <p class="location">Bâtiment B, RDC</p>
+                        <div class="room-stats">
+                            <span><i class="fas fa-bed"></i> 2 Lits</span>
+                            <span><i class="fas fa-shower"></i> Privatif</span>
+                            <span><i class="fas fa-expand"></i> 25m²</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="price">33000 FCFA<span>/mois</span></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Room Card 3 -->
+                <a href="chambre.html" class="room-card">
+                    <div class="room-image">
+                        <img src="assets/images/3.jpg" alt="Suite">
+                        <span class="room-tag">Luxe</span>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Suite Universitaire</h3>
+                            <div class="rating"><i class="fas fa-star"></i> 5.0</div>
+                        </div>
+                        <p class="location">Bâtiment A, Dernier étage</p>
+                        <div class="room-stats">
+                            <span><i class="fas fa-bed"></i> 1 Lit King</span>
+                            <span><i class="fas fa-shower"></i> Balnéo</span>
+                            <span><i class="fas fa-expand"></i> 30m²</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="price">100000 FCFA<span>/mois</span></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Room Detail Overlay -->
+        <div id="room-detail" class="detail-overlay">
+            <div class="detail-container">
+                <button class="close-detail" onclick="closeDetail()"><i class="fas fa-times"></i></button>
+                <div class="detail-content">
+                    <div class="detail-left">
+                        <div class="main-img-container">
+                            <img src="assets/images/2.jpg" alt="Main Image" id="detail-main-img">
+                        </div>
+                        <div class="gallery-grid">
+                            <img src="assets/images/2.jpg" alt="Gallery 1">
+                            <img src="assets/images/3.jpg" alt="Gallery 2">
+                            <img src="assets/images/4.jpg" alt="Gallery 3">
+                            <img src="assets/images/5.jpg" alt="Gallery 4">
+                        </div>
+                        <div class="detail-agent">
+                            <div class="agent-info">
+                                <div class="agent-avatar">SJ</div>
+                                <div>
+                                    <h4>Administration Saint Jean</h4>
+                                    <a href="#">Voir le profil</a>
+                                </div>
+                            </div>
+                            <p>Notre équipe est à votre disposition pour organiser une visite et répondre à toutes vos questions concernant ce studio.</p>
+                            <div class="agent-btns">
+                                <button class="btn-call"><i class="fas fa-phone"></i> Appeler</button>
+                                <button class="btn-email"><i class="fas fa-envelope"></i> Email</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detail-right">
+                        <div class="detail-header">
+                            <h2 id="detail-title">Studio Solo Confort</h2>
+                            <div class="detail-price" id="detail-price">60000 FCFA<span>/mois</span></div>
+                        </div>
+                        <p class="detail-address"><i class="fas fa-location-dot"></i> 8430 Saint Jean Ave, Campus Nord</p>
+                        
+                        <div class="detail-stats">
+                            <div class="stat-item"><i class="fas fa-bed"></i> 1 Lit</div>
+                            <div class="stat-item"><i class="fas fa-shower"></i> 1 Bain</div>
+                            <div class="stat-item"><i class="fas fa-expand"></i> 18m²</div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>Description</h3>
+                            <p>À la Résidence Saint Jean, nous avons pensé à tout pour votre réussite. Ce studio moderne offre un espace optimisé avec coin bureau, kitchenette équipée et salle de bain privative. Profitez d'un calme absolu pour vos révisions.</p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>Proximité</h3>
+                            <ul class="location-list">
+                                <li><span>Bibliothèque Centrale</span> <span>0.2 miles</span></li>
+                                <li><span>Faculté des Sciences</span> <span>0.5 miles</span></li>
+                                <li><span>Station de Métro</span> <span>0.3 miles</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>Points forts</h3>
+                            <ul class="features-list">
+                                <li>Climatisation individuelle</li>
+                                <li>Wifi Fibre inclus</li>
+                                <li>Mobilier ergonomique</li>
+                                <li>Double vitrage</li>
+                                <li>Accès sécurisé 24/7</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="temoignages">
+            <div class="section-header align-left">
+                <h2 class="section-title">Paroles d'étudiants</h2>
+                <p class="section-subtitle">Ce que vivent nos résidents</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">« J'ai trouvé ici bien plus qu'un logement, c'est devenu mon second foyer. Les gens qu'on rencontre, les moments partagés, tout cela m'a vraiment aidée à m'épanouir. »</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar1.jpg" alt="Marie" class="avatar">
+                        <div>
+                            <h4>Eric Kevin</h4>
+                            <span>Étudiante, Informatique et Systèmes d'Information</span>
+                        </div>
+                        <img src="assets/images/webflow-logo.png" alt="Logo" class="partner-logo">
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">« La tranquillité des lieux m'a permis de me concentrer sur mes études sans stress. C'est rare de trouver un endroit aussi bien pensé pour les étudiants. »</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar2.jpg" alt="Thomas" class="avatar">
+                        <div>
+                            <h4>Vaneck Minla'a</h4>
+                            <span>Étudiant, Informatique et Systèmes d'Information</span>
+                        </div>
+                        <img src="assets/images/webflow-logo.png" alt="Logo" class="partner-logo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--<section id="communaute">
+            <div class="split-section">
+                <div class="split-text">
+                    <h2 class="acceuil-title">Rejoignez notre communauté</h2>
+                    <p class="acceuil-subtitle">Inscrivez-vous pour recevoir les informations sur les disponibilités et les événements à venir.</p>
+                    <div class="hero-btns">
+                        <button class="acceuil-button-1">S'inscrire</button>
+                        <button class="acceuil-button-2">Visiter</button>
+                    </div>
+                </div>
+                <div class="split-image">
+                    <img src="assets/images/communaute.jpg" alt="Communauté" class="acceuil-image">
+                </div>
+            </div>
+        </section>-->
+
+        <section id="contact">
+            <div class="section-header">
+                <span class="category-tag">Contact</span>
+                <h2 class="section-title">Nous contacter</h2>
+                <p class="section-subtitle">Une question ? Une demande de visite ? Notre équipe vous répond sous 24h.</p>
+            </div>
+            <div class="contact-grid">
+                <!-- Formulaire -->
+                <form class="contact-form" id="contact-form" onsubmit="return false;">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-nom">Nom complet</label>
+                            <input type="text" id="contact-nom" placeholder="Jean Dupont" autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Adresse e-mail</label>
+                            <input type="email" id="contact-email" placeholder="jean@exemple.com" autocomplete="email">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-sujet">Sujet</label>
+                        <input type="text" id="contact-sujet" placeholder="Demande de visite, renseignement…">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" rows="5" placeholder="Décrivez votre demande…"></textarea>
+                    </div>
+                    <button type="submit" class="acceuil-button-1" style="margin-top:0.5rem">Envoyer le message <i class="fas fa-paper-plane" style="margin-left:8px"></i></button>
+                </form>
+
+                <!-- Infos de contact -->
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Résidence Universitaire Saint Jean<br>Campus Nord, Bâtiment A</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+237 651 39 38 47<br>+237 696 72 45 86<br>Lun–Ven, 8h–18h</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@saintjean-residence.cm</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Lundi – Vendredi : 8h – 18h<br>Samedi : 9h – 13h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="footer-grid">
+            <!-- Colonne 1 : Branding -->
+            <div class="footer-brand footer-col">
+                <a href="#acceuil" class="logo-text">Saint<span class="text-accent">Jean</span></a>
+                <p>La résidence universitaire Saint Jean, un cadre de vie pensé pour la réussite et l'épanouissement des étudiants.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Colonne 2 : Navigation -->
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#acceuil">Accueil</a></li>
+                    <li><a href="#espace">Les Espaces</a></li>
+                    <li><a href="#pourquoi">Pourquoi Saint Jean</a></li>
+                    <li><a href="#catalogue">Catalogue</a></li>
+                    <li><a href="#temoignages">Témoignages</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne 3 : Résidence -->
+            <div class="footer-col">
+                <h4>Résidence</h4>
+                <ul>
+                    <li><a href="#securite">Sécurité</a></li>
+                    <li><a href="#avantage">Avantages</a></li>
+                    <li><a href="#communaute">Communauté</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">Mentions légales</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne 4 : Newsletter -->
+            <div class="footer-col footer-newsletter">
+                <h4>Restez informé</h4>
+                <p>Recevez les dernières disponibilités et actualités de la résidence directement dans votre boîte mail.</p>
+                <form class="newsletter-form" onsubmit="return false;">
+                    <input type="email" id="newsletter-email" placeholder="Votre adresse e-mail" autocomplete="email">
+                    <button type="submit">S'abonner</button>
+                </form>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 Résidence Saint Jean. Tous droits réservés.</span>
+            <div class="footer-bottom-links">
+                <a href="#">Confidentialité</a>
+                <a href="#">CGU</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>
